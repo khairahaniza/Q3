@@ -5,3 +5,10 @@ matplotlib
 seaborn
 torch
 numpy
+
+streamlit==1.53.0
+torch==2.2.2
+torchvision==0.17.2
+pillow
+pandas
+requests
